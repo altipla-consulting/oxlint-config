@@ -15,6 +15,7 @@
         "tsx": "never"
       }
     ],
+    "no-nested-ternary": "error",
     "no-var": "error",
     "typescript/no-unnecessary-type-assertion": "error",
     "typescript/no-misused-promises": [
